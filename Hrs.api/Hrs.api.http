@@ -1,0 +1,6 @@
+@Hrs.api_HostAddress = http://localhost:5221
+
+GET {{Hrs.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

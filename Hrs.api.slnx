@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Hrs.api.Business/Hrs.api.Business.csproj" />
+  <Project Path="Hrs.api.Repository/Hrs.api.Repository.csproj" />
+  <Project Path="Hrs.api.Shared/Hrs.api.Shared.csproj" />
+  <Project Path="Hrs.api/Hrs.api.csproj" />
+</Solution>
